@@ -1,0 +1,1 @@
+My code for the Advent of code 2026. All written in Python for learning purposes. 
